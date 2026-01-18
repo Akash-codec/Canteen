@@ -39,7 +39,7 @@ from the `Backend` directory:
 npm run dev
 ```
 
-_The backend server will typically run on `http://localhost:5000` (or similar, check console output)._
+_The backend server will typically run on `http://localhost:8000` (or similar, check console output)._
 
 ### 2. Start the Frontend Development Server
 
@@ -51,9 +51,3 @@ npm run dev
 
 _The frontend will running on `http://localhost:5173`._
 
-## Features
-
-- **Student Management**: Add new students with auto-generated referral codes.
-- **Snack Menu**: Browse and search for snacks.
-- **Ordering System**: Place orders directly from a student's profile or the menu.
-- **Order History**: View past orders for each student.
